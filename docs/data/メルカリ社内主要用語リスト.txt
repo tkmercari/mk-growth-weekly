@@ -1,0 +1,71 @@
+メルカリ社内主要用語リスト
+1. サービス・ビジネス指標関連
+
+GMV (Gross Merchandise Value):
+
+定義: メルカリC2Cマーケットプレイスで取引された商品の総額。
+計算式: kouzoh-bq-basic-tables-jp-prod.actions.transactions_c2c テーブルの total_price の合計。
+GPV (Gross Payment Volume):
+
+定義: 決済サービス（例：メルペイ）を通じて処理された決済の総額。GMVとは異なります。
+Transactions (取引):
+
+定義: C2Cマーケットプレイスにおける購入アクションの数。
+計算式: kouzoh-bq-basic-tables-jp-prod.actions.transactions_c2c テーブルの transaction_evidence_id のカウント。
+BUU (Buyer Unique Users):
+
+定義: 商品を購入したユニークユーザーの数。
+計算式: kouzoh-bq-basic-tables-jp-prod.actions.transactions_c2c テーブルの buyer_id のユニークカウント。
+SUU (Seller Unique Users):
+
+定義: 商品を販売したユニークユーザーの数。
+計算式: kouzoh-bq-basic-tables-jp-prod.actions.transactions_c2c テーブルの seller_id のユニークカウント。
+Listings (出品):
+
+定義: メルカリC2Cマーケットプレイスに出品された商品の数。
+計算式: kouzoh-bq-basic-tables-jp-prod.objects.items_c2c テーブルの item_id のカウント。
+LUU (Lister Unique Users):
+
+定義: 商品を出品したユニークユーザーの数。
+計算式: kouzoh-bq-basic-tables-jp-prod.objects.items_c2c テーブルの lister_id のユニークカウント。
+AOV (Average Order Value):
+
+定義: 平均取引単価。
+STR (Sell Through Rate):
+
+定義: 出品された商品が一定期間内（例: 24時間以内）に売れる率。
+BCR (Buyer Conversion Rate):
+
+定義: 購入に至ったユーザーの割合を示す指標。買物に関するユーザー体験（Buyer UX）の主要な指標の一つ。季節要因などで変動する傾向がある。
+Demand (デマンド):
+
+定義: マーケットプレイスにおける商品の「購入需要」や、購入を検討している「お客さま」側を指す。
+Supply (サプライ):
+
+定義: マーケットプレイスにおける商品の「供給」や、商品を出品している「お客さま」側を指す。
+2. ユーザー・商品・取引関連
+
+お客さま: メルカリグループのサービスを利用する、または利用する可能性のある個人。
+Item / 商品: C2Cマーケットプレイスで取引される個々の品物。
+Transaction / 取引: C2Cマーケットプレイスでの購入行為。
+Seller: C2Cマーケットプレイスで商品を販売したユーザー。
+Buyer: C2Cマーケットプレイスで商品を購入したユーザー。
+Bundle / まとめ買い: 同じ出品者から複数の商品を一度に購入すること。
+Shops: メルカリのB2Cサービス「メルカリShops」を指す。
+Product: メルカリShopsで販売される商品。C2Cのitemと異なり、複数個在庫があり、複数回販売され得る。
+Shop: メルカリShopsに出店している法人アカウント。
+Bizlisting: 企業による出品。
+3. 決済・金融関連
+
+Outer Payment / External Payment / Outer決済: メルカリプラットフォーム外でメルペイを利用した決済（例：実店舗での支払い）。
+定額払い (EP): メルペイでの支払いを毎月定額で分割して支払う方法。イージーペイとも呼ばれる。
+後払い (SP): メルペイでの支払いを後日まとめて支払う方法。スマートペイとも呼ばれる。定額払いも後払いの一種。
+RC (RealCard) / メルカード: メルペイの利用限度額や残高を利用して支払いができる物理カード/バーチャルカード形式のサービス。
+4. その他の社内用語
+
+XB (Cross-Border) / 越境: メルカリに出品された商品を海外の提携ECサイト経由で購入できるサービス。
+XB Partner / XBパートナー: メルカリのアイテムを海外で販売する提携企業。
+TX: "Transactions" の略称。
+Laplace: お客さまがメルカリのアプリやWebを操作したログを取得するロギングシステム。現在の主力システム。
+Home: メルカリアプリを立ち上げた際に表示される画面。通常、アプリ版のHome画面を指す。
+SKU (Stock Keeping Unit): 在庫管理上の最小単位。

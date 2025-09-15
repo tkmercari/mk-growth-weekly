@@ -1,0 +1,10 @@
+# PDF処理用ライブラリ
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+
+# OCR用ライブラリ
+pytesseract==0.3.10
+Pillow>=9.1
+
+# 注意: 以下のライブラリはPython標準ライブラリのため、インストール不要
+# sqlite3, pathlib, json, re, datetime, typing
